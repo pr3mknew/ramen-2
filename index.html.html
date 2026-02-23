@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenLeaf Café</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+  <div class="container">
+    <a class="navbar-brand" href="#">Ichiraku Ramen</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#menu">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="home" class="text-center p-5 bg-light">
+  <div class="container">
+    <h1>Welcome to Ichiraku Ramen</h1>
+    <p>Authentic Ramen & Fresh Beverages</p>
+    <a href="#menu" class="btn btn-success">Order Now</a>
+  </div>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu" class="p-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Menu</h2>
+
+    <div class="row">
+
+      <!-- Product 1 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="w.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Tonkotsu Ramen</h5>
+            <p class="card-text">RM15</p>
+            <a href="#" class="btn btn-success">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="c.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Chicken Broth Ramen</h5>
+            <p class="card-text">RM12</p>
+            <a href="#" class="btn btn-success">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="b.jpg" class="card-img-top">
+          <div class="card-body">
+            <h5 class="card-title">Beef Broth Ramen</h5>
+            <p class="card-text">RM10</p>
+            <a href="#" class="btn btn-success">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT US -->
+<section id="about" class="bg-light p-5">
+  <div class="container text-center">
+    <h2>About Us</h2>
+    <p>GreenLeaf Café is a local café that provides healthy organic meals and refreshing drinks for a better lifestyle.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="p-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+
+    <form>
+      <input type="text" class="form-control mb-3" placeholder="Your Name">
+      <input type="email" class="form-control mb-3" placeholder="Your Email">
+      <textarea class="form-control mb-3" placeholder="Your Message"></textarea>
+      <button class="btn btn-success">Submit</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-success text-white text-center p-3">
+  <p>Follow us on:</p>
+  <a href="#" class="text-white">Facebook</a> |
+  <a href="#" class="text-white">Instagram</a> |
+  <a href="#" class="text-white">WhatsApp</a>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
